@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сергей Мысин — Дух леса</title>
+  <meta name="description" content="Сергей Мысин — «Дух леса». Слушайте на Яндекс Музыке, VK Музыка, Spotify, Amazon Music и ЗВУК.">
+  <style>
+    :root {
+      --bg1: #012d1e;
+      --bg2: #064d2d;
+      --gold: #ffd700;
+      --text: #ffffff;
+      --muted: #d0d0d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    header { padding: 40px 20px 10px; }
+    header h1 {
+      font-size: clamp(24px, 5vw, 34px);
+      margin: 0 0 10px;
+      color: var(--gold);
+      letter-spacing: 0.3px;
+    }
+    header p {
+      font-size: clamp(14px, 3.5vw, 18px);
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.4;
+    }
+    .buttons {
+      margin: 30px auto 10px;
+      width: min(620px, 94vw);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 0 12px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 14px 18px;
+      background: var(--gold);
+      color: #012d1e;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 14px;
+      transition: transform .08s ease, filter .2s ease;
+      box-shadow: 0 6px 18px rgba(0,0,0,.22);
+      border: 0;
+      font-size: 16px;
+    }
+    .btn:hover { filter: brightness(1.05); transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn img {
+      height: 22px;
+      width: auto;
+      display: block;
+    }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 8px 0 24px;
+      opacity: .9;
+    }
+    footer { margin: 16px 0 24px; font-size: 12px; color: #bdbdbd; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Сергей Мысин — «Дух леса»</h1>
+    <p>Музыка, в которой оживает дыхание природы.<br>Добавь в плейлист и поддержи релиз!</p>
+  </header>
+
+  <main>
+    <div class="buttons">
+      <!-- Yandex Music -->
+      <a class="btn" href="https://music.yandex.ru/track/141874179?utm_source=social&utm_medium=link&utm_campaign=dukh_lesa_yandex" target="_blank" rel="noopener">
+        <img alt="Яндекс Музыка" src="https://commons.wikimedia.org/wiki/Special:FilePath/Yandex%20Music%20logo%202023.svg">
+        Яндекс Музыка
+      </a>
+
+      <!-- VK Music -->
+      <a class="btn" href="https://vk.com/audio272429917_456239169_3fd4fab735b9c21fa2?utm_source=social&utm_medium=link&utm_campaign=dukh_lesa_vk" target="_blank" rel="noopener">
+        <img alt="VK Музыка" src="https://commons.wikimedia.org/wiki/Special:FilePath/VK_Music_Full_Logo.svg">
+        VK Музыка
+      </a>
+
+      <!-- Spotify -->
+      <a class="btn" href="https://open.spotify.com/track/4DCx6eIbltJjcL641arxjv?si=8TImaKTuTn-8XsnOkKsOGA&utm_source=social&utm_medium=link&utm_campaign=dukh_lesa_spotify" target="_blank" rel="noopener">
+        <img alt="Spotify" src="https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Spotify%20Logo.svg">
+        Spotify
+      </a>
+
+      <!-- Amazon Music -->
+      <a class="btn" href="https://music.amazon.com/tracks/B0FM747SGT?marketplaceId=A3K6Y4MI8GDYMT&musicTerritory=LT&ref=dm_sh_PmBxYp9gezX4MvRPgAZIc9Av8&utm_source=social&utm_medium=link&utm_campaign=dukh_lesa_amazon" target="_blank" rel="noopener">
+        <img alt="Amazon Music" src="https://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20Music%20logo.svg">
+        Amazon Music
+      </a>
+
+      <!-- ZVUK -->
+      <a class="btn" href="https://share.zvuk.com/cLQ0/he5in2b8?utm_source=social&utm_medium=link&utm_campaign=dukh_lesa_zvuk" target="_blank" rel="noopener">
+        <img alt="ЗВУК" src="https://commons.wikimedia.org/wiki/Special:FilePath/Zvuk%20(full%20logo).svg">
+        ЗВУК
+      </a>
+    </div>
+    <p class="note">Добавьте трек в свои плейлисты и поделитесь с друзьями — это сильнее всего помогает выйти в рекомендации.</p>
+  </main>
+
+  <footer>
+    © 2025 Сергей Мысин. Все права защищены.
+  </footer>
+</body>
+</html>
